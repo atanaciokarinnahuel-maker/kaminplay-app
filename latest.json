@@ -1,10 +1,13 @@
 {
-  "code": 9,
-  "name": "0.7.1",
-  "apk": "https://raw.githubusercontent.com/atanaciokarinnahuel-maker/kaminplay-app/main/apk/kaminplay-0.7.1-fed0e7f1.apk",
-  "sha256": "fed0e7f1a21013a295d9d6fe6185efd0db2a3b3fa2dafd65a02e388429fe39d2",
-  "size": 36121827,
+  "code": 11,
+  "name": "0.8.0",
+  "apk": "https://raw.githubusercontent.com/atanaciokarinnahuel-maker/kaminplay-app/main/apk/kaminplay-0.8.0-1c2b5afc.apk",
+  "sha256": "1c2b5afce5236d08e03476c6870c3eafada786e67959b72558584f08e33bb94f",
+  "size": 36269703,
   "notes": [
-    "Los reels arrancan desde el principio también en teléfonos lentos"
+    "Si «Actualizar» no instala, descárgala esta única vez desde el enlace: esta versión lo arregla",
+    "En pantalla completa, los mensajes suben por el video",
+    "Velocidad 2x, calidad y saltos más cómodos",
+    "El chat se ve mientras escribes, y el botón atrás ya no te saca de la sala"
   ]
 }
