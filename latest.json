@@ -1,0 +1,13 @@
+{
+  "code": 8,
+  "name": "0.7.0",
+  "apk": "https://raw.githubusercontent.com/atanaciokarinnahuel-maker/kaminplay-app/main/apk/kaminplay-0.7.0-83750c6f.apk",
+  "sha256": "83750c6f70ae67786656c31634ffa45f8c0a2a198bb2c9aa1c1e22eef2c0b18f",
+  "size": 36121831,
+  "notes": [
+    "TikTok, Reels y Shorts juntos, sin enlaces",
+    "Cada reel arranca solo y se repite",
+    "Si Drive corta una película, sigue en su reproductor",
+    "Diseño nuevo de vidrio"
+  ]
+}
