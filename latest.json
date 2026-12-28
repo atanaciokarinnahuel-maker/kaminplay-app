@@ -1,14 +1,13 @@
 {
-  "code": 13,
-  "name": "0.9.0",
-  "apk": "https://raw.githubusercontent.com/atanaciokarinnahuel-maker/kaminplay-app/main/apk/kaminplay-0.9.0-91fc1b87.apk",
-  "sha256": "91fc1b87a26bf8bef606881a90e7f8161984734ebae8b502b3d956e5f48a9e6b",
-  "size": 36613767,
+  "code": 14,
+  "name": "0.10.0",
+  "apk": "https://raw.githubusercontent.com/atanaciokarinnahuel-maker/kaminplay-app/main/apk/kaminplay-0.10.0-4bad9607.apk",
+  "sha256": "4bad96070e93de4d9d3d6c185a7f3ad2666c88260667d05b4012f16ffb21505e",
+  "size": 36844169,
   "notes": [
-    "La sala de ustedes dos: entran desde el inicio, sin códigos",
-    "Los mensajes a pantalla entera, y responder deslizando uno",
-    "YouTube entero en pantalla completa, con brillo y volumen al deslizar",
-    "Listas de YouTube y qué sigue al terminar, sin salir de la sala",
-    "Tu foto, tu nombre, tu color, tus reacciones y apodos en el perfil"
+    "Avisos con la app cerrada: cuando entra a la sala, te llama o te escribe",
+    "Pantalla completa en YouTube y en videos verticales, con brillo, volumen y chat deslizando",
+    "Fondo a tu gusto: tu foto o el de tu teléfono, con desenfoque, brillo y opacidad",
+    "Deslizar por la barra ya no adelanta el video, saltos de 5 a 30 s y candado de pantalla"
   ]
 }
