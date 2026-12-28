@@ -1,11 +1,16 @@
 {
-  "code": 12,
-  "name": "0.8.1",
-  "apk": "https://raw.githubusercontent.com/atanaciokarinnahuel-maker/kaminplay-app/main/apk/kaminplay-0.8.1-a71008c3.apk",
-  "sha256": "a71008c31b116f4bcab1c850170db69506c2748fd4a725c04392e8edaca7747b",
-  "size": 36269703,
+  "code": 13,
+  "name": "0.9.0",
+  "apk": "https://raw.githubusercontent.com/atanaciokarinnahuel-maker/kaminplay-app/main/apk/kaminplay-0.9.0-abfa7822.apk",
+  "sha256": "abfa7822721d12d97215bd5ad0be897cea653eb8b0b641725a7ea77d0a869ecb",
+  "size": 36613767,
   "notes": [
-    "Más lugar para la conversación al escribir en pantalla completa",
-    "Los controles ya no se enciman sobre el video mientras escribes"
+    "La sala de ustedes dos: entran desde el inicio, sin códigos (después de coincidir una vez con esta versión)",
+    "Los mensajes a pantalla entera, deslizando hacia la izquierda",
+    "Desliza un mensaje hacia la derecha para responder justo a ese",
+    "YouTube entero en pantalla completa; abre dos dedos para llenarla",
+    "Brillo y volumen deslizando hacia arriba o abajo sobre el video",
+    "Al terminar un video te ofrece qué sigue, y puedes agregar listas de YouTube",
+    "Tu foto, tu nombre, tu color, tus reacciones y apodos en el perfil"
   ]
 }
